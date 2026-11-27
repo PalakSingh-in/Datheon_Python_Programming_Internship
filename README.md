@@ -1,4 +1,3 @@
-# Datheon_Python_Programming_Internship
 # Datheon Python Programming Internship
 
 This repository contains Python programming projects developed as part of the Datheon Python Programming Internship.
